@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curso de Bitcoin — Versão Ultra Completa</title>
+
+<style>
+  body { font-family: Arial, sans-serif; background:#f4f4f4; color:#222; padding:20px; line-height:1.7; }
+  h1, h2 { color:#d49800; }
+  h1 { font-size:28px; }
+  h2 { font-size:22px; margin-top:25px; }
+  section { background:white; padding:18px; margin-bottom:20px; border-radius:12px; box-shadow:0 4px 16px rgba(0,0,0,0.07); }
+  ul, ol { margin-left:22px; }
+  .aside { background:#fff7d1; border-left:5px solid #d49800; padding:10px; border-radius:8px; margin-top:10px; }
+  footer { text-align:center; margin-top:25px; color:#555; font-size:14px; }
+  table { border-collapse: collapse; width:100%; margin-top:10px; }
+  table, th, td { border:1px solid #ccc; padding:8px; }
+  .quiz-block { background:#eef7ff; padding:10px; border-radius:8px; margin-top:10px; }
+  .code { background:#111; color:#f4f4f4; padding:12px; border-radius:8px; white-space: pre-wrap; }
+</style>
+</head>
+
+<body>
+<h1>Curso de Bitcoin — Versão Ultra Completa</h1>
+<p>Este é o curso mais completo que já produzi para você: história, fundamentos técnicos, segurança, mineração, economia, investimentos, psicologia de mercado, exemplos práticos, tabelas, exercícios, simulações e muito mais.</p>
+
+<section>
+<h2>1. História do Bitcoin (completa)</h2>
+<p>O Bitcoin surgiu em 2008 quando Satoshi Nakamoto publicou o whitepaper “Bitcoin: A Peer-to-Peer Electronic Cash System”. Alguns fatores importantes influenciaram seu nascimento:</p>
+<ul>
+  <li>Crise financeira de 2008 — perda de confiança no sistema bancário.</li>
+  <li>Falhas de intermediários — bancos podem congelar fundos, limitar transações, cobrar taxas.</li>
+  <li>Ideias cypherpunks — defesa de privacidade e descentralização.</li>
+</ul>
+
+<p>Momentos históricos importantes:</p>
+<ul>
+  <li>2009 — Gênesis block.</li>
+  <li>2010 — Primeira compra com Bitcoin (10.000 BTC por duas pizzas).</li>
+  <li>2013 — Primeira grande alta global.</li>
+  <li>2017 — Quebra de US$ 20.000.</li>
+  <li>2021 — Primeiro país (El Salvador) a adotar Bitcoin como moeda legal.</li>
+</ul>
+</section>
+
+<section>
+<h2>2. Blockchain: explicação técnica profunda</h2>
+<p>Blockchain é um livro-contábil distribuído, composto por blocos encadeados. Cada bloco contém:</p>
+<ul>
+  <li>Lista de transações</li>
+  <li>Hash do bloco anterior</li>
+  <li>Nonce (usado na mineração)</li>
+  <li>Merkle root</li>
+</ul>
+
+<p>O conceito de árvore de Merkle permite compressão de milhares de transações em um único hash.</p>
+
+<div class="code">
+Exemplo ilustrativo de Merkle Tree:
+- Hash A + Hash B → Hash AB
+- Hash C + Hash D → Hash CD
+- Hash AB + Hash CD → Merkle Root
+</div>
+
+<div class="aside">
+O Merkle root garante integridade: se qualquer transação for alterada, o Merkle root muda completamente.
+</div>
+</section>
+
+<section>
+<h2>3. Transações: UTXO, inputs e outputs</h2>
+<p>O Bitcoin funciona via modelo UTXO (Unspent Transaction Output). Isso significa que seu saldo não é armazenado como “conta bancária”, mas como pequenas unidades indivisíveis de valor.</p>
+
+<p>Uma transação típica contém:</p>
+<ul>
+  <li><strong>Inputs:</strong> valores recebidos anteriormente.</li>
+  <li><strong>Outputs:</strong> destino e troco.</li>
+</ul>
+
+<p>Exemplo prático:</p>
+<div class="code">
+Alice tem 0.015 BTC divididos em:
+- 0.01 BTC
+- 0.005 BTC
+
+Ela envia 0.012 BTC para Bob.
+
+Inputs usados:
+  0.01 + 0.005 = 0.015
+
+Outputs:
+  0.012 → Bob
+  0.003 → Troco para Alice
+</div>
+</section>
+
+<section>
+<h2>4. Carteiras e segurança avançada</h2>
+<p>Existem quatro categorias principais:</p>
+<ul>
+  <li>Hot wallets (celular/computador)</li>
+  <li>Hardware wallets</li>
+  <li>Multisig (2 ou 3 assinaturas)</li>
+  <li>Custódia por terceiros (exchanges)</li>
+</ul>
+
+<h3>Seed phrase (BIP39)</h3>
+<p>A seed phrase normalmente possui 12 ou 24 palavras, com equivalentes matemáticos às chaves privadas. Ela deve ser:</p>
+<ul>
+  <li>Armazenada offline</li>
+  <li>Nunca fotografada</li>
+  <li>Nunca digitada em sites</li>
+  <li>Guardada em 2 locais físicos diferentes</li>
+</ul>
+</section>
+
+<section>
+<h2>5. Mineração, halving e dificuldade</h2>
+<p>A mineração mantém a rede segura. Mineração envolve:</p>
+<ul>
+  <li>Computadores especializados (ASICs)</li>
+  <li>Prova de trabalho</li>
+  <li>Recompensas por bloco</li>
+</ul>
+
+<h3>Halving</h3>
+<p>A cada 4 anos a recompensa diminui pela metade. Isso reduz a inflação do Bitcoin ao longo do tempo.</p>
+
+<h3>Dificuldade</h3>
+<p>A rede se ajusta automaticamente para manter 1 bloco a cada ~10 minutos.</p>
+</section>
+
+<section>
+<h2>6. Como comprar, vender e armazenar com segurança</h2>
+<ul>
+  <li>Compra em exchanges</li>
+  <li>P2P (com cautela)</li>
+  <li>OTC para grandes volumes</li>
+</ul>
+
+<h3>Estratégias de compra</h3>
+<ul>
+  <li>DCA (Dollar-Cost Average) — comprar sempre o mesmo valor</li>
+  <li>Buy the dip — compras em quedas (mais arriscado)</li>
+  <li>Carteira multisig para grandes valores</li>
+</ul>
+</section>
+
+<section>
+<h2>7. Economia do Bitcoin</h2>
+<p>O Bitcoin se baseia em princípios econômicos fundamentais:</p>
+<ul>
+  <li>Oferta limitada (21 milhões)</li>
+  <li>Escassez digital verificável</li>
+  <li>Efeito de rede</li>
+  <li>Descentralização por incentivos</li>
+</ul>
+
+<p>Comparação:</p>
+<table>
+<tr><th>Característica</th><th>Bitcoin</th><th>Moeda fiduciária</th></tr>
+<tr><td>Oferta</td><td>Limitada</td><td>Ilimitada</td></tr>
+<tr><td>Emissão</td><td>Programada</td><td>Governos</td></tr>
+<tr><td>Controle</td><td>Descentralizado</td><td>Centralizado</td></tr>
+</table>
+</section>
+
+<section>
+<h2>8. Psicologia do investidor</h2>
+<p>O comportamento emocional é uma das maiores causas de perdas.</p>
+
+<ul>
+  <li>FOMO — comprar por medo de ficar de fora</li>
+  <li>FUD — medo causado por notícias negativas</li>
+  <li>HODL — manter posição despite volatilidade</li>
+</ul>
+</section>
+
+<section>
+<h2>9. Exercícios e simulações</h2>
+
+<div class="quiz-block">
+<strong>Exercício 1:</strong><br>
+Explique em suas palavras o que garante a segurança do Bitcoin.
+</div>
+
+<div class="quiz-block">
+<strong>Exercício 2:</strong><br>
+Descreva a diferença entre seed phrase e chave privada.
+</div>
+
+<div class="quiz-block">
+<strong>Exercício 3:</strong><br>
+Liste três vantagens e três riscos do Bitcoin.
+</div>
+
+</section>
+
+<section>
+<h2>10. Glossário</h2>
+<ul>
+  <li><strong>UTXO:</strong> Unidade não gasta de Bitcoin.</li>
+  <li><strong>Node:</strong> Computador que valida regras da rede.</li>
+  <li><strong>Proof-of-Work:</strong> Protocolo de consenso usado pelo Bitcoin.</li>
+  <li><strong>Seed phrase:</strong> Frase de recuperação.</li>
+</ul>
+</section>
+
+<section>
+<h2>Download</h2>
+<p>Este é o arquivo completo do curso:</p>
+<p><a href="curso_bitcoin_ultra.html" download>Clique aqui para baixar o HTML</a></p>
+</section>
+
+<footer>© 2025 — Curso de Bitcoin Ultra Completo</footer>
+
+</body>
+</html>
